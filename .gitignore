@@ -1,0 +1,12 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+# Dataset files (download separately)
+data/ml-1m/
+data/processed/
+
+
